@@ -1,0 +1,22 @@
+{
+  "name": "aivora",
+  "version": "1.0.0",
+  "description": "Minimal Node.js + Express backend for AIVORA",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "test": "node test/smoke.js"
+  },
+  "keywords": [
+    "multi-ai",
+    "express",
+    "backend",
+    "health-check"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.23.1"
+  }
+}
